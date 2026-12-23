@@ -1,0 +1,19 @@
+# 依赖与构建产物
+node_modules/
+dist/
+.vite/
+
+# 工具缓存与本地配置
+.qmuse/
+.trae-html-share-packages/
+.screenshots/
+temp/
+ppt-build/
+
+# 提交包（构建产物，可由源码重建）
+submission/*.zip
+
+# 系统与日志
+.DS_Store
+Thumbs.db
+*.log
